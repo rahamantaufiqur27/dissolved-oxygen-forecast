@@ -1,0 +1,276 @@
+{
+  "sites": 103,
+  "known_sites": 83,
+  "unseen_sites": 20,
+  "site_days": 582083,
+  "share_of_days_below_5": 0.09903742249816606,
+  "horizons": {
+    "1": {
+      "training_rows": 335945,
+      "calibration_rows": 27008,
+      "damping": 0.8709684281367327,
+      "known_sites": {
+        "forecasts": 107987,
+        "sites": 83,
+        "mae_model": 0.24939663629186082,
+        "mae_persistence": 0.27092427792234247,
+        "mae_damped": 0.27537812764112046,
+        "skill_vs_persistence": 0.07945999448839469,
+        "interval_coverage_90": 0.8834489336679415,
+        "interval_half_width": 0.5142437082104703,
+        "low_oxygen_days": 10866,
+        "alarm_model": {
+          "events": 10866,
+          "alarms": 10931,
+          "hits": 9617,
+          "recall": 0.8850542978096816,
+          "precision": 0.879791418900375
+        },
+        "alarm_persistence": {
+          "events": 10866,
+          "alarms": 10875,
+          "hits": 9542,
+          "recall": 0.8781520338671084,
+          "precision": 0.8774252873563219
+        },
+        "onset_model": {
+          "onsets": 1324,
+          "recall": 0.775679758308157,
+          "alarm_level": 0.030262329680094683,
+          "alarms_per_onset_caught": 5.664070107108082
+        },
+        "onset_damped": {
+          "onsets": 1324,
+          "recall": 0.7424471299093656,
+          "alarm_level": -5.6907205926957065,
+          "alarms_per_onset_caught": 5.872838250254324
+        },
+        "mae_climatology": 0.6865938527633189,
+        "skill_vs_damped": 0.0943484203767968,
+        "share_of_sites_where_model_wins": 0.8192771084337349
+      },
+      "unseen_sites": {
+        "forecasts": 25254,
+        "sites": 20,
+        "mae_model": 0.24410310013207234,
+        "mae_persistence": 0.2673992238853251,
+        "mae_damped": 0.2673992238853251,
+        "skill_vs_persistence": 0.08712113451474857,
+        "interval_coverage_90": 0.8863546368892057,
+        "interval_half_width": 0.5142437082104703,
+        "low_oxygen_days": 2532,
+        "alarm_model": {
+          "events": 2532,
+          "alarms": 2558,
+          "hits": 2318,
+          "recall": 0.915481832543444,
+          "precision": 0.9061767005473026
+        },
+        "alarm_persistence": {
+          "events": 2532,
+          "alarms": 2529,
+          "hits": 2296,
+          "recall": 0.9067930489731437,
+          "precision": 0.907868722815342
+        },
+        "onset_model": {
+          "onsets": 236,
+          "recall": 0.864406779661017,
+          "alarm_level": 0.02011996445497622,
+          "alarms_per_onset_caught": 6.514705882352941
+        },
+        "onset_damped": {
+          "onsets": 236,
+          "recall": 0.8601694915254238,
+          "alarm_level": -5.8,
+          "alarms_per_onset_caught": 6.182266009852217
+        },
+        "share_of_sites_where_model_wins": 0.7
+      },
+      "error_added_when_shuffled": {
+        "recent oxygen": 2.692004411652715,
+        "temperature and saturation": 0.054829386704125044,
+        "streamflow": 0.01091171323146764,
+        "season": 0.005572301180005262
+      }
+    },
+    "3": {
+      "training_rows": 332087,
+      "calibration_rows": 26637,
+      "damping": 0.6712115566888932,
+      "known_sites": {
+        "forecasts": 106956,
+        "sites": 83,
+        "mae_model": 0.442864289130353,
+        "mae_persistence": 0.49193593627285986,
+        "mae_damped": 0.46565178209806773,
+        "skill_vs_persistence": 0.0997521090130088,
+        "interval_coverage_90": 0.8816616178615505,
+        "interval_half_width": 0.9222687453088163,
+        "low_oxygen_days": 10757,
+        "alarm_model": {
+          "events": 10757,
+          "alarms": 10367,
+          "hits": 8491,
+          "recall": 0.7893464720647021,
+          "precision": 0.8190411883862255
+        },
+        "alarm_persistence": {
+          "events": 10757,
+          "alarms": 10761,
+          "hits": 8537,
+          "recall": 0.793622757274333,
+          "precision": 0.7933277576433417
+        },
+        "onset_model": {
+          "onsets": 2220,
+          "recall": 0.7216216216216216,
+          "alarm_level": 0.07619664376618994,
+          "alarms_per_onset_caught": 3.9332084893882646
+        },
+        "onset_damped": {
+          "onsets": 2220,
+          "recall": 0.6563063063063063,
+          "alarm_level": -5.777421362659592,
+          "alarms_per_onset_caught": 4.2251201098146876
+        },
+        "mae_climatology": 0.6849607476008326,
+        "skill_vs_damped": 0.048936767438196194,
+        "share_of_sites_where_model_wins": 0.9036144578313253
+      },
+      "unseen_sites": {
+        "forecasts": 25020,
+        "sites": 20,
+        "mae_model": 0.4669990599719678,
+        "mae_persistence": 0.5189928057553957,
+        "mae_damped": 0.5189928057553957,
+        "skill_vs_persistence": 0.10018201641109625,
+        "interval_coverage_90": 0.872501998401279,
+        "interval_half_width": 0.9222687453088163,
+        "low_oxygen_days": 2528,
+        "alarm_model": {
+          "events": 2528,
+          "alarms": 2479,
+          "hits": 2133,
+          "recall": 0.84375,
+          "precision": 0.8604275917708754
+        },
+        "alarm_persistence": {
+          "events": 2528,
+          "alarms": 2517,
+          "hits": 2106,
+          "recall": 0.8330696202531646,
+          "precision": 0.8367103694874851
+        },
+        "onset_model": {
+          "onsets": 422,
+          "recall": 0.7606635071090048,
+          "alarm_level": 0.054473101325224316,
+          "alarms_per_onset_caught": 4.43613707165109
+        },
+        "onset_damped": {
+          "onsets": 422,
+          "recall": 0.6658767772511849,
+          "alarm_level": -5.8,
+          "alarms_per_onset_caught": 4.451957295373665
+        },
+        "share_of_sites_where_model_wins": 0.85
+      },
+      "error_added_when_shuffled": {
+        "recent oxygen": 2.466277935223649,
+        "temperature and saturation": 0.05619569417544629,
+        "streamflow": 0.01840806347779711,
+        "season": 0.03833757685176725
+      }
+    },
+    "7": {
+      "training_rows": 328125,
+      "calibration_rows": 26086,
+      "damping": 0.4954482565503435,
+      "known_sites": {
+        "forecasts": 105746,
+        "sites": 83,
+        "mae_model": 0.5710980678924138,
+        "mae_persistence": 0.6604845573355022,
+        "mae_damped": 0.5698192269486473,
+        "skill_vs_persistence": 0.13533471517288365,
+        "interval_coverage_90": 0.8843265939137178,
+        "interval_half_width": 1.1852565698304396,
+        "low_oxygen_days": 10639,
+        "alarm_model": {
+          "events": 10639,
+          "alarms": 9926,
+          "hits": 7776,
+          "recall": 0.7308957608797819,
+          "precision": 0.7833971388273222
+        },
+        "alarm_persistence": {
+          "events": 10639,
+          "alarms": 10642,
+          "hits": 7806,
+          "recall": 0.7337155747720651,
+          "precision": 0.7335087389588423
+        },
+        "onset_model": {
+          "onsets": 2833,
+          "recall": 0.6427815037063184,
+          "alarm_level": 0.11161159242505558,
+          "alarms_per_onset_caught": 3.5332235035694675
+        },
+        "onset_damped": {
+          "onsets": 2833,
+          "recall": 0.6081891987292622,
+          "alarm_level": -5.80967410181061,
+          "alarms_per_onset_caught": 3.6778874056877537
+        },
+        "mae_climatology": 0.683509242817916,
+        "skill_vs_damped": -0.002244292370783274,
+        "share_of_sites_where_model_wins": 0.963855421686747
+      },
+      "unseen_sites": {
+        "forecasts": 24752,
+        "sites": 20,
+        "mae_model": 0.6161790860749615,
+        "mae_persistence": 0.7065530058177116,
+        "mae_damped": 0.7065530058177116,
+        "skill_vs_persistence": 0.12790819513697782,
+        "interval_coverage_90": 0.8680510665804784,
+        "interval_half_width": 1.1852565698304396,
+        "low_oxygen_days": 2517,
+        "alarm_model": {
+          "events": 2517,
+          "alarms": 2401,
+          "hits": 1950,
+          "recall": 0.7747318235995232,
+          "precision": 0.812161599333611
+        },
+        "alarm_persistence": {
+          "events": 2517,
+          "alarms": 2494,
+          "hits": 1955,
+          "recall": 0.7767183154549067,
+          "precision": 0.7838813151563753
+        },
+        "onset_model": {
+          "onsets": 562,
+          "recall": 0.7259786476868327,
+          "alarm_level": 0.08177758184466763,
+          "alarms_per_onset_caught": 3.659313725490196
+        },
+        "onset_damped": {
+          "onsets": 562,
+          "recall": 0.5533807829181495,
+          "alarm_level": -5.8,
+          "alarms_per_onset_caught": 4.006430868167203
+        },
+        "share_of_sites_where_model_wins": 0.9
+      },
+      "error_added_when_shuffled": {
+        "recent oxygen": 2.322151476969723,
+        "temperature and saturation": 0.05943997249019828,
+        "streamflow": 0.021108108646127555,
+        "season": 0.1288918487804659
+      }
+    }
+  }
+}
