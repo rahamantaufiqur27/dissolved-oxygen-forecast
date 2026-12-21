@@ -216,6 +216,12 @@ described in:
 > Quality Management. *American Journal of Advanced Technology and Engineering
 > Solutions*, 1(01), 1–19. https://doi.org/10.63125/a08zay47
 
+## More
+
+- [Methods note](docs/METHODS.md)
+- [Runnable example](examples/quickstart.py)
+- [Changelog](CHANGELOG.md)
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
